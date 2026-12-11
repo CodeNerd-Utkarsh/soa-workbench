@@ -1,0 +1,11 @@
+SoA Workbench — review and marking of extracted clinical-trial Schedules of Activities
+Copyright 2026 The SoA Workbench Authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+SoA Workbench is independent software. It is not affiliated with or endorsed by
+CDISC or TransCelerate. The Unified Study Definitions Model (USDM) is a CDISC
+standard; this project only implements it.
+
+Protocol documents used as test fixtures come only from public sources such as
+ClinicalTrials.gov and stay under their original terms.
