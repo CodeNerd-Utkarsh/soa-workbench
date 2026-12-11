@@ -28,6 +28,8 @@ An SoA isn't stored as a grid in USDM. It is a timeline:
 
 ## Data
 
+Seed data: the CDISC USDM v4 example studies (MIT); see [`data/seed/`](data/seed/README.md). Run `make seed-fetch` for the protocol PDFs.
+
 Only public protocols (e.g. ClinicalTrials.gov). No confidential or employer documents.
 
 ## License
