@@ -7,7 +7,7 @@ Extractors (rule-based or LLM) get most SoA cells right, but nobody knows *which
 SoA Workbench runs two independent extractions, sends a reviewer only the cells where they
 disagree or are unsure, links every cell to its spot on the PDF page, and measures how accurate each extractor really is.
 
-> Status: **planning**. See [`docs/plan.md`](docs/plan.md) and the [project board](https://github.com/users/CodeNerd-Utkarsh/projects).
+> Status: **planning**. See [`docs/plan.md`](docs/plan.md) and the [project board](https://github.com/users/CodeNerd-Utkarsh/projects/5).
 
 ## Why USDM
 

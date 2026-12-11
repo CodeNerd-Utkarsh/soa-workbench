@@ -4,7 +4,7 @@
 | --- | --- |
 | **Version** | 0.1 · 2026-12-11 |
 | **Spec / vision** | [`project03.md`](project03.md) (requirement IDs referenced below) |
-| **Tracking** | [Milestones](https://github.com/CodeNerd-Utkarsh/soa-workbench/milestones) · [Issues](https://github.com/CodeNerd-Utkarsh/soa-workbench/issues) · Project board (linked in README) |
+| **Tracking** | [Milestones](https://github.com/CodeNerd-Utkarsh/soa-workbench/milestones) · [Issues](https://github.com/CodeNerd-Utkarsh/soa-workbench/issues) · [Project #5](https://github.com/users/CodeNerd-Utkarsh/projects/5) |
 
 Living document: update it in the same PR as any scope or order change.
 
