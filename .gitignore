@@ -22,3 +22,6 @@ dist/
 # Local data (uploaded PDFs, DB volumes, downloaded protocols)
 .data/
 uploads/
+
+# Protocol PDFs are sponsor-copyrighted; fetched by `make seed-fetch`, never committed
+data/seed/pdf/
